@@ -1,0 +1,7 @@
+2026-12-01 21:36:13: INFO: --Clicked on Backpack cart button--
+2026-12-01 21:36:15: INFO: --Clicked on Bike-light cart button--
+2026-12-01 21:36:17: INFO: --Clicked on tshirt cart button--
+2026-12-01 21:36:19: INFO: --Clicked on cart button--
+2026-12-01 21:36:22: INFO: --Act & Exp Cart Products mismatch--
+2026-12-01 21:36:22: INFO: --Act Result--['Sauce Labs Backpack', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Onesie']
+2026-12-01 21:36:22: INFO: --Exp Result--['Sauce Labs Backpack,', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Onesie']

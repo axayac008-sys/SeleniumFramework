@@ -1,0 +1,9 @@
+2026-11-29 20:17:01: WARNING: Metadata file C:\Users\good day\.cache\selenium\se-metadata.json cannot be parsed: EOF while parsing a list at line 23 column 1. Using empty metadata
+2026-11-29 20:17:06: INFO: Username entered
+2026-11-29 20:17:07: INFO: Username entered
+2026-11-29 20:17:08: INFO: Password entered
+2026-11-29 20:17:09: INFO: Password entered
+2026-11-29 20:17:10: INFO: Clicked on login button
+2026-11-29 20:17:12: INFO: Clicked on login button
+2026-11-29 20:17:12: INFO: Details are correct
+2026-11-29 20:17:14: INFO: Incorrect credentials
